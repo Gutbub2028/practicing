@@ -1,0 +1,15 @@
+body{
+    color: white;
+    background: green;
+    background-size: cover;
+}
+button{
+    background: goldenrod;
+    padding: 5px 10px;
+}
+h2{
+    color: goldenrod;
+    font-size: large;
+    background:blanchedalmond;
+    text-align: center;
+}
